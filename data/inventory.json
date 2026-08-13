@@ -1,0 +1,27 @@
+[
+  {
+    "productId": 1,
+    "stock": 18,
+    "lowStockThreshold": 5
+  },
+  {
+    "productId": 2,
+    "stock": 19,
+    "lowStockThreshold": 5
+  },
+  {
+    "productId": 3,
+    "stock": 20,
+    "lowStockThreshold": 5
+  },
+  {
+    "productId": 4,
+    "stock": 20,
+    "lowStockThreshold": 5
+  },
+  {
+    "productId": 5,
+    "stock": 19,
+    "lowStockThreshold": 5
+  }
+]

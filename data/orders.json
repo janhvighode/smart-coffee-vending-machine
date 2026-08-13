@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "userId": 2,
+    "userEmail": "newuser@gmail.com",
+    "items": [
+      {
+        "price": 80,
+        "quantity": 2,
+        "productId": 1,
+        "name": "Espresso"
+      }
+    ],
+    "totalAmount": 160,
+    "paymentMethod": "Cash",
+    "status": "Completed",
+    "createdAt": "2026-08-13T12:03:32.494Z",
+    "updatedAt": "2026-08-13T13:12:18.019Z"
+  },
+  {
+    "id": 2,
+    "userId": 3,
+    "userEmail": "ghodegunjan200@gmail.com",
+    "items": [
+      {
+        "productId": 1,
+        "name": "Espresso",
+        "quantity": 2,
+        "price": 80
+      }
+    ],
+    "totalAmount": 160,
+    "paymentMethod": "Cash",
+    "status": "Pending",
+    "createdAt": "2026-08-13T12:31:04.975Z"
+  },
+  {
+    "id": 3,
+    "userId": 2,
+    "userEmail": "newuser@gmail.com",
+    "items": [
+      {
+        "productId": 1,
+        "name": "Espresso",
+        "quantity": 2,
+        "price": 80
+      }
+    ],
+    "totalAmount": 160,
+    "paymentMethod": "Cash",
+    "status": "Pending",
+    "createdAt": "2026-08-13T12:54:54.715Z"
+  },
+  {
+    "id": 4,
+    "userId": 2,
+    "userEmail": "newuser@gmail.com",
+    "items": [
+      {
+        "productId": 1,
+        "name": "Espresso",
+        "quantity": 1,
+        "price": 80
+      }
+    ],
+    "totalAmount": 80,
+    "paymentMethod": "Cash",
+    "status": "Pending",
+    "createdAt": "2026-08-13T13:01:55.605Z"
+  },
+  {
+    "id": 5,
+    "userId": 3,
+    "userEmail": "ghodegunjan200@gmail.com",
+    "items": [
+      {
+        "productId": 5,
+        "name": "Mocha",
+        "quantity": 1,
+        "price": 140
+      }
+    ],
+    "totalAmount": 140,
+    "paymentMethod": "Cash",
+    "status": "Pending",
+    "createdAt": "2026-08-13T13:19:57.970Z"
+  },
+  {
+    "id": 6,
+    "userId": 4,
+    "userEmail": "gunjan@gmail.com",
+    "items": [
+      {
+        "productId": 1,
+        "name": "Espresso",
+        "quantity": 1,
+        "price": 80
+      },
+      {
+        "productId": 2,
+        "name": "Cappuccino",
+        "quantity": 1,
+        "price": 120
+      }
+    ],
+    "totalAmount": 200,
+    "paymentMethod": "Cash",
+    "status": "Completed",
+    "createdAt": "2026-08-13T14:16:27.213Z",
+    "updatedAt": "2026-08-13T14:17:08.102Z"
+  }
+]

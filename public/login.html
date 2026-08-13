@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Smart Coffee Vending Machine</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+    <div class="auth-container">
+
+        <div class="auth-card">
+
+            <!-- COFFEE ICON -->
+
+            <div class="coffee-icon">
+                ☕
+            </div>
+
+
+            <!-- TITLE -->
+
+            <h1>
+                Welcome Back
+            </h1>
+
+
+            <p class="auth-subtitle">
+                Login to your Smart Coffee account
+            </p>
+
+
+            <!-- ================================
+                 LOGIN FORM
+            ================================= -->
+
+            <form id="loginForm">
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- LOGIN BUTTON -->
+
+                <button
+                    type="submit"
+                    class="btn-primary"
+                    id="loginButton"
+                >
+                    Login
+                </button>
+
+
+            </form>
+
+
+            <!-- MESSAGE -->
+
+            <div id="message"></div>
+
+
+            <!-- REGISTER LINK -->
+
+            <p class="auth-footer">
+
+                Don't have an account?
+
+                <a href="register.html">
+                    Create Account
+                </a>
+
+            </p>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- AUTH JS -->
+
+    <script src="js/auth.js"></script>
+    <script src="js/toast.js"></script>
+
+
+    <!-- ================================
+         LOGIN SCRIPT
+    ================================= -->
+
+    <script>
+
+        document
+            .getElementById("loginForm")
+            .addEventListener("submit", async function(event) {
+
+                event.preventDefault();
+
+
+                // ========================================
+                // GET INPUT VALUES
+                // ========================================
+
+                const email =
+                    document
+                        .getElementById("email")
+                        .value
+                        .trim();
+
+
+                const password =
+                    document
+                        .getElementById("password")
+                        .value;
+
+
+                const button =
+                    document
+                        .getElementById("loginButton");
+
+
+                const message =
+                    document
+                        .getElementById("message");
+
+
+                // ========================================
+                // CLEAR MESSAGE
+                // ========================================
+
+                message.innerHTML = "";
+
+
+                // ========================================
+                // LOADING
+                // ========================================
+
+                button.disabled = true;
+
+                button.textContent = "Logging in...";
+
+
+                try {
+
+                    // ========================================
+                    // LOGIN API
+                    // ========================================
+
+                    const data =
+                        await loginUser(
+                            email,
+                            password
+                        );
+
+
+                    console.log(
+                        "LOGIN SUCCESS:",
+                        data
+                    );
+
+
+                    console.log(
+                        "USER:",
+                        getCurrentUser()
+                    );
+
+
+                    console.log(
+                        "TOKEN:",
+                        getToken()
+                    );
+
+
+                    // ========================================
+                    // SUCCESS MESSAGE
+                    // ========================================
+
+                    message.innerHTML = `
+
+                        <div class="success-message">
+
+                            Login successful! Redirecting...
+
+                        </div>
+
+                    `;
+                    showToast("☕ Login successful!");
+
+
+                    // ========================================
+                    // REDIRECT
+                    // ========================================
+
+                    setTimeout(function() {
+
+                        const user =
+                            getCurrentUser();
+
+
+                        if (!user) {
+
+                            console.error(
+                                "User not found in localStorage"
+                            );
+
+                            message.innerHTML = `
+
+                                <div class="error-message">
+
+                                    Login successful but user session
+                                    was not saved.
+
+                                </div>
+
+
+                            `;
+                            showToast(error.message, "error");
+
+                            button.disabled = false;
+
+                            button.textContent = "Login";
+
+                            return;
+
+                        }
+
+
+                        console.log(
+                            "REDIRECTING USER:",
+                            user
+                        );
+
+
+                        // ADMIN
+
+                        if (user.role === "admin") {
+
+                            window.location.href =
+                                "/admin-dashboard.html";
+
+                        }
+
+                        // NORMAL USER
+
+                        else {
+
+                            window.location.href =
+                                "/user-dashboard.html";
+
+                        }
+
+
+                    }, 700);
+
+
+                } catch (error) {
+
+                    // ========================================
+                    // LOGIN ERROR
+                    // ========================================
+
+                    console.error(
+                        "LOGIN ERROR:",
+                        error
+                    );
+
+
+                    message.innerHTML = `
+
+                        <div class="error-message">
+
+                            ${error.message}
+
+                        </div>
+
+                    `;
+
+
+                    button.disabled = false;
+
+                    button.textContent = "Login";
+
+                }
+
+            });
+
+    </script>
+
+
+</body>
+
+</html>

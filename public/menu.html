@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Coffee | Smart Coffee Vending Machine</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            ☕ Smart Coffee
+        </div>
+
+        <div class="nav-links">
+
+            <a href="user-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="menu.html">
+                Order Coffee
+            </a>
+
+            <a href="my-orders.html">
+                My Orders
+            </a>
+
+            <a href="profile.html">
+                Profile
+            </a>
+
+            <button onclick="logoutUser()" class="logout-btn">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN -->
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+
+            <div>
+                <h1>☕ Choose Your Coffee</h1>
+
+                <p>
+                    Select your favourite coffee and place your order.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- MENU + CART -->
+
+        <section class="menu-layout">
+
+            <!-- PRODUCTS -->
+
+            <div class="products-section">
+
+                <h2>Available Coffee</h2>
+
+                <div id="productsContainer">
+
+                    <div class="loading">
+                        Loading coffee menu...
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CART -->
+
+            <div class="cart-section">
+
+                <h2>🛒 Your Cart</h2>
+
+                <div id="cartContainer">
+
+                    <div class="empty-state">
+                        <div class="empty-icon">☕</div>
+
+                        <p>
+                            Your cart is empty.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="cart-summary">
+
+                    <div class="cart-total">
+
+                        <span>
+                            Total
+                        </span>
+
+                        <strong id="cartTotal">
+                            ₹0
+                        </strong>
+
+                    </div>
+
+
+                    <select id="paymentMethod">
+
+                        <option value="Cash">
+                            Cash
+                        </option>
+
+                        <option value="UPI">
+                            UPI
+                        </option>
+
+                        <option value="Card">
+                            Card
+                        </option>
+
+                    </select>
+
+
+                    <button
+                        id="placeOrderButton"
+                        class="btn-primary"
+                        onclick="placeOrder()"
+                        disabled
+                    >
+                        Place Order
+                    </button>
+
+                </div>
+
+                <div id="orderMessage"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/auth.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/toast.js"></script>
+
+</body>
+
+</html>

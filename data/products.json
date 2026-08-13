@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Espresso",
+    "description": "Strong and rich classic coffee",
+    "basePrice": 80,
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Cappuccino",
+    "description": "Smooth coffee with creamy milk foam",
+    "basePrice": 120,
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Latte",
+    "description": "Mild coffee with steamed milk",
+    "basePrice": 130,
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Americano",
+    "description": "Espresso with hot water",
+    "basePrice": 100,
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Mocha",
+    "description": "Coffee blended with chocolate",
+    "basePrice": 140,
+    "available": true
+  }
+]

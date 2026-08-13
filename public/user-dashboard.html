@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>User Dashboard | Smart Coffee Vending Machine</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ================================
+         NAVBAR
+    ================================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            ☕ Smart Coffee
+        </div>
+
+        <div class="nav-links">
+
+            <a href="user-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="menu.html">
+                Order Coffee
+            </a>
+
+            <a href="my-orders.html">
+                My Orders
+            </a>
+
+            <a href="profile.html">
+                Profile
+            </a>
+
+            <button onclick="logoutUser()" class="logout-btn">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================================
+         MAIN CONTENT
+    ================================= -->
+
+    <main class="dashboard-container">
+
+        <!-- Welcome -->
+
+        <section class="welcome-section">
+
+            <div>
+
+                <h1>
+                    Welcome, <span id="userName">User</span>! 👋
+                </h1>
+
+                <p>
+                    Ready for your perfect cup of coffee?
+                </p>
+
+            </div>
+
+            <a href="menu.html" class="btn-primary">
+                ☕ Order Coffee
+            </a>
+
+        </section>
+
+
+        <!-- ================================
+             STAT CARDS
+        ================================= -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    ☕
+                </div>
+
+                <div>
+
+                    <h3 id="totalOrders">
+                        0
+                    </h3>
+
+                    <p>
+                        Total Orders
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    ⏳
+                </div>
+
+                <div>
+
+                    <h3 id="pendingOrders">
+                        0
+                    </h3>
+
+                    <p>
+                        Pending Orders
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    ₹
+                </div>
+
+                <div>
+
+                    <h3 id="totalSpent">
+                        ₹0
+                    </h3>
+
+                    <p>
+                        Total Spent
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================
+             RECENT ORDERS
+        ================================= -->
+
+        <section class="orders-section">
+
+            <div class="section-header">
+
+                <div>
+
+                    <h2>
+                        My Recent Orders
+                    </h2>
+
+                    <p>
+                        Your latest coffee orders
+                    </p>
+
+                </div>
+
+                <a href="my-orders.html">
+                    View All →
+                </a>
+
+            </div>
+
+
+            <!-- Orders will load here -->
+
+            <div id="ordersContainer">
+
+                <div class="loading">
+                    Loading orders...
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ================================
+         JAVASCRIPT
+    ================================= -->
+
+    <script src="js/auth.js"></script>
+    <script src="js/user.js"></script>
+    <script src="js/toast.js"></script>
+
+</body>
+
+</html>

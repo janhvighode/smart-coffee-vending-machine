@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profile | Smart Coffee Vending Machine</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            ☕ Smart Coffee
+        </div>
+
+        <div class="nav-links">
+
+            <a href="user-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="menu.html">
+                Order Coffee
+            </a>
+
+            <a href="my-orders.html">
+                My Orders
+            </a>
+
+            <a href="profile.html">
+                Profile
+            </a>
+
+            <button onclick="logoutUser()" class="logout-btn">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN -->
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+
+            <div>
+
+                <h1>
+                    My Profile 👤
+                </h1>
+
+                <p>
+                    View your Smart Coffee account information.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROFILE CARD -->
+
+        <section class="profile-section">
+
+            <div class="profile-card">
+
+                <div class="profile-avatar">
+                    👤
+                </div>
+
+
+                <h2 id="profileName">
+                    User
+                </h2>
+
+                <p id="profileEmail">
+                    user@example.com
+                </p>
+
+
+                <div class="profile-details">
+
+                    <div class="profile-detail">
+
+                        <span>
+                            👤 Name
+                        </span>
+
+                        <strong id="detailName">
+                            -
+                        </strong>
+
+                    </div>
+
+
+                    <div class="profile-detail">
+
+                        <span>
+                            📧 Email
+                        </span>
+
+                        <strong id="detailEmail">
+                            -
+                        </strong>
+
+                    </div>
+
+
+                    <div class="profile-detail">
+
+                        <span>
+                            🔐 Account Type
+                        </span>
+
+                        <strong id="detailRole">
+                            -
+                        </strong>
+
+                    </div>
+
+
+                    <div class="profile-detail">
+
+                        <span>
+                            🆔 User ID
+                        </span>
+
+                        <strong id="detailId">
+                            -
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="logout-btn profile-logout"
+                    onclick="logoutUser()"
+                >
+                    Logout
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/auth.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/toast.js"></script>
+
+</body>
+
+</html>

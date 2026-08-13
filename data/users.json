@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Test User",
+    "email": "test@gmail.com",
+    "password": "$2b$10$//zcLqEvenuR5lm9BDam6OH5jFh33U8QLddXwfvbaGQb.9OwsuvuS",
+    "role": "user",
+    "createdAt": "2026-08-12T16:28:56.220Z"
+  },
+  {
+    "id": 2,
+    "name": "Janhvi Test",
+    "email": "newuser@gmail.com",
+    "password": "$2b$10$txQfFgdBGYijJPF7VqYc1e5/aTLQeHPMk4TkksWcuG1beLPqcH4TK",
+    "role": "user",
+    "createdAt": "2026-08-13T11:51:18.610Z"
+  },
+  {
+    "id": 3,
+    "name": "Janhvi Ghode",
+    "email": "ghodegunjan200@gmail.com",
+    "password": "$2b$10$ckZUDljiIzTfqpZrwiVc9O/5DLW0CIJ0mvn6gMD91C47cO84womk6",
+    "role": "admin",
+    "createdAt": "2026-08-13T12:08:24.971Z"
+  },
+  {
+    "id": 4,
+    "name": "Gunjan Narnaware",
+    "email": "gunjan@gmail.com",
+    "password": "$2b$10$PPAzJkxU.AHc11V/VQhXnuxF5XacG09r5DLASBY/qFI7ZWosZlDdi",
+    "role": "user",
+    "createdAt": "2026-08-13T14:15:51.588Z"
+  }
+]
